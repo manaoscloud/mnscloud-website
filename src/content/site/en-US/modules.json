@@ -106,6 +106,18 @@
       ]
     },
     {
+      "slug": "ged",
+      "eyebrow": "Documents",
+      "title": "GED - Electronic Document Management",
+      "summary": "Organize documents per customer, with a searchable archive, versions, retention, a customer portal and electronic signature, under your brand.",
+      "href": "/modules/ged",
+      "features": [
+        { "title": "Accounts and folders", "description": "A space organized per customer, with folders and permissions." },
+        { "title": "Content search", "description": "Text extraction, OCR and search with page previews." },
+        { "title": "Electronic signature", "description": "Native signature or your own Clicksign/D4Sign account." }
+      ]
+    },
+    {
       "slug": "developers",
       "eyebrow": "Ecosystem",
       "title": "Developers And Public Connectors",

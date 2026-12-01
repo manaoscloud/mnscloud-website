@@ -68,5 +68,53 @@
       "Dados de clientes por ambiente, controlados pela API."
     ],
     "ctaTitle": "Mantenha a operação do cliente perto da infraestrutura que o atende."
+  },
+  "ged": {
+    "title": "GED - Gestão Eletrônica de Documentos - MNSCloud",
+    "description": "Módulo GED da MNSCloud: documentos organizados por cliente, arquivo pesquisável, versões com SHA-256, antivírus, retenção, portal do cliente e assinatura eletrônica.",
+    "eyebrow": "GED",
+    "heading": "Documentos organizados por cliente, com segurança e arquivo pesquisável",
+    "lead": "Escritórios de contabilidade, provedores e empresas de serviços operam o próprio GED para os seus clientes, com a sua marca: cada cliente tem a sua conta, as suas pastas e o seu portal, e a equipe encontra qualquer documento em segundos.",
+    "cardTitle": "O que o módulo entrega",
+    "items": [
+      "Contas por cliente e pastas para organizar o arquivo de cada um.",
+      "Arquivos versionados, com impressão digital SHA-256 de cada versão.",
+      "Verificação de antivírus em todo envio.",
+      "Extração de texto, OCR e busca no conteúdo, com pré-visualização das páginas.",
+      "Retenção por tipo de documento, bloqueio legal (legal hold) e descarte com dupla aprovação.",
+      "Na aprovação, registra os metadados de digitalização do Anexo II do Decreto 10.278/2020 e apoia a sua rotina de digitalização.",
+      "Portal do cliente com filtros, visualizador, envio de arquivos para revisão e pedidos de documento.",
+      "Sugestões de metadados por IA, com limite mensal de IA por conta.",
+      "Assinatura eletrônica: nativa da MNSCloud (assinatura simples, Lei 14.063/2020) ou na sua própria conta Clicksign/D4Sign, com código de verificação pública.",
+      "Região de armazenamento no Brasil disponível como opção, para manter os dados no país."
+    ],
+    "sectionsTitle": "Para quem é",
+    "sections": [
+      {
+        "title": "Escritórios de contabilidade",
+        "items": [
+          "Documentos fiscais e trabalhistas organizados por cliente.",
+          "Pedidos de documento pelo portal, com acompanhamento do que falta.",
+          "Assinatura eletrônica de contratos e termos."
+        ]
+      },
+      {
+        "title": "Provedores e ISPs",
+        "items": [
+          "Contratos e documentos dos assinantes em um só arquivo.",
+          "Portal do cliente para consultar e enviar documentos.",
+          "Retenção e descarte conforme o tipo de documento."
+        ]
+      },
+      {
+        "title": "Empresas de serviços",
+        "items": [
+          "Propostas, contratos e anexos por cliente, sempre à mão.",
+          "Busca no conteúdo para achar o documento certo.",
+          "Versões e histórico para saber o que mudou e quando."
+        ]
+      }
+    ],
+    "ctaTitle": "Ofereça um GED sob a sua marca aos seus clientes."
   }
 }

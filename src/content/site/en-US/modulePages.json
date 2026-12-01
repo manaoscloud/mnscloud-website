@@ -68,5 +68,53 @@
       "Tenant-aware customer data controlled by the API."
     ],
     "ctaTitle": "Keep customer operations close to the infrastructure that serves them."
+  },
+  "ged": {
+    "title": "GED - Electronic Document Management - MNSCloud",
+    "description": "MNSCloud GED module: documents organized per customer, searchable archive, SHA-256 versions, antivirus, retention, customer portal and electronic signature.",
+    "eyebrow": "GED",
+    "heading": "Documents organized per customer, with security and a searchable archive",
+    "lead": "Accounting firms, providers and service companies run their own GED for their customers, under their brand: each customer has an account, folders and a portal, and the team finds any document in seconds.",
+    "cardTitle": "What the module delivers",
+    "items": [
+      "Accounts per customer and folders to organize each archive.",
+      "Versioned files, with a SHA-256 fingerprint for every version.",
+      "Antivirus check on every upload.",
+      "Text extraction, OCR and full-text search, with page previews.",
+      "Retention by document type, legal hold and two-person disposal.",
+      "On approval, it records the digitization metadata of Annex II of Brazilian Decree 10.278/2020 and supports your digitization routine.",
+      "Customer portal with filters, viewer, upload for review and document requests.",
+      "AI suggestions of metadata, with a monthly AI limit per account.",
+      "Electronic signature: native MNSCloud (simple signature, Brazilian Law 14.063/2020) or your own Clicksign/D4Sign account, with a public verification code.",
+      "A Brazilian storage region is available as an option, to keep data in the country."
+    ],
+    "sectionsTitle": "Who it is for",
+    "sections": [
+      {
+        "title": "Accounting firms",
+        "items": [
+          "Tax and labor documents organized per customer.",
+          "Document requests through the portal, tracking what is missing.",
+          "Electronic signature of contracts and terms."
+        ]
+      },
+      {
+        "title": "Providers and ISPs",
+        "items": [
+          "Subscriber contracts and documents in a single archive.",
+          "Customer portal to view and send documents.",
+          "Retention and disposal according to the document type."
+        ]
+      },
+      {
+        "title": "Service companies",
+        "items": [
+          "Proposals, contracts and attachments per customer, always at hand.",
+          "Content search to find the right document.",
+          "Versions and history to know what changed and when."
+        ]
+      }
+    ],
+    "ctaTitle": "Offer a GED under your own brand to your customers."
   }
 }

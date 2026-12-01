@@ -61,6 +61,18 @@
       ]
     },
     {
+      "slug": "ged",
+      "eyebrow": "Documentos",
+      "title": "GED - Gestão Eletrônica de Documentos",
+      "summary": "Organize documentos por cliente, com arquivo pesquisável, versões, retenção, portal do cliente e assinatura eletrônica, sob a sua marca.",
+      "href": "/modules/ged",
+      "features": [
+        { "title": "Contas e pastas", "description": "Um espaço organizado por cliente, com pastas e permissões." },
+        { "title": "Busca no conteúdo", "description": "Extração de texto, OCR e busca com pré-visualização das páginas." },
+        { "title": "Assinatura eletrônica", "description": "Assinatura nativa ou com a sua conta Clicksign/D4Sign." }
+      ]
+    },
+    {
       "slug": "developers",
       "eyebrow": "Ecossistema",
       "title": "Desenvolvedores e Conectores Públicos",
