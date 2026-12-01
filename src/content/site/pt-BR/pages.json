@@ -182,7 +182,8 @@
       "manageTitle": "Uso e administração",
       "manage": [
         "O MCP está incluído nos módulos contratados, com cota mensal de uso justo por ambiente e limites de taxa. Consulte o consumo e os limites aplicáveis na página MCP (IA). A assinatura do assistente é separada; operações com cobrança própria mantêm seus custos.",
-        "O administrador do ambiente gerencia o acesso na página MCP (IA): pode desativar o MCP, restringir módulos e controlar os clientes permitidos. Em Aplicativos conectados, revise os consentimentos e revogue acessos que não sejam mais necessários.",
+        "O administrador do ambiente gerencia o acesso na página MCP (IA): pode desativar o MCP e restringir módulos. Em Aplicativos conectados, revise os consentimentos e revogue acessos que não sejam mais necessários.",
+        "Clientes finais podem se conectar pelo portal do cliente (/oauth/consent) com acesso somente leitura quando o ambiente habilita essa opção (portalEnabled), e revogar o acesso em Aplicativos conectados.",
         "Se atingir um limite, consulte MCP (IA) e respeite o intervalo de nova tentativa informado pelo serviço. Se faltar uma ferramenta, confira o módulo contratado, suas permissões, os escopos do consentimento e a política do administrador."
       ],
       "securityTitle": "Segurança ao conectar",
