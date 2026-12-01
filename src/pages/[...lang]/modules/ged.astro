@@ -1,0 +1,116 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Header from '../../../components/Header.astro';
+import Footer from '../../../components/Footer.astro';
+import CTA from '../../../components/CTA.astro';
+import { localeParams, type Locale } from '../../../i18n';
+import { getContent } from '../../../lib/content';
+
+export function getStaticPaths() {
+  return localeParams();
+}
+
+const { locale } = Astro.props as { locale: Locale };
+const { modulePages } = getContent(locale);
+
+const page = modulePages.ged;
+---
+
+<BaseLayout title={page.title} description={page.description}>
+  <Header />
+  <main>
+    <section class="section">
+      <div class="container detail-grid">
+        <div>
+          <span class="eyebrow">{page.eyebrow}</span>
+          <h1>{page.heading}</h1>
+          <p class="lead">
+            {page.lead}
+          </p>
+        </div>
+        <div class="card detail-card">
+          <h2>{page.cardTitle}</h2>
+          <ul>
+            {page.items.map((item) => <li>{item}</li>)}
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="section audience-section" aria-labelledby="ged-audience-title">
+      <div class="container">
+        <h2 id="ged-audience-title">{page.sectionsTitle}</h2>
+        <div class="audience-grid">
+          {
+            page.sections.map((section) => (
+              <article class="card audience-card">
+                <h3>{section.title}</h3>
+                <ul>
+                  {section.items.map((item) => <li>{item}</li>)}
+                </ul>
+              </article>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+    <CTA title={page.ctaTitle} />
+  </main>
+  <Footer />
+</BaseLayout>
+
+<style>
+  h1 {
+    margin: 12px 0 18px;
+    font-size: clamp(2.4rem, 5.5vw, 4.2rem);
+    line-height: 0.95;
+  }
+
+  .detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    gap: 34px;
+    align-items: start;
+  }
+
+  .detail-card {
+    padding: 28px;
+  }
+
+  li {
+    margin-bottom: 14px;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+
+  .audience-section h2 {
+    margin: 0 0 22px;
+  }
+
+  .audience-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .audience-card {
+    padding: 24px;
+  }
+
+  .audience-card h3 {
+    margin: 0 0 14px;
+  }
+
+  @media (max-width: 860px) {
+    .detail-grid,
+    .audience-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+
+  @media (max-width: 520px) {
+    .detail-card {
+      padding: 20px;
+    }
+  }
+</style>
