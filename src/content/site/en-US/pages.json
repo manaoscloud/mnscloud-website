@@ -60,7 +60,11 @@
         "text": "API-facing changes are reviewed before merge. Public clients follow the API contract; the control plane remains the source of truth for authority and policy."
       }
     ],
-    "ctaTitle": "Build integrations on the contract, not on private assumptions."
+    "ctaTitle": "Build integrations on the contract, not on private assumptions.",
+    "mcpAction": {
+      "label": "Connect AI assistants (MCP)",
+      "href": "/developers/"
+    }
   },
   "developers": {
     "title": "Developers - MNSCloud",
@@ -114,7 +118,81 @@
     "governanceText": "Contributions enter through Pull Requests, with security checks, code ownership, and CI. MNSCloud may sponsor, pay, contract, or hire contributors when their work shows strong value, but paid work requires explicit written agreement.",
     "boundaryTitle": "Public code, private control plane.",
     "boundaryText": "Public repositories contain clients, agents, installers, website code, and edge connectors. The core API, database schema, tenant policy, billing logic, routing authority, and secret resolution remain in the private control plane.",
-    "ctaTitle": "Build with us without weakening the platform boundary."
+    "ctaTitle": "Build with us without weakening the platform boundary.",
+    "mcp": {
+      "title": "Connect AI assistants (MCP)",
+      "description": "Connect Claude, ChatGPT, Cursor and VS Code to MNSCloud with your permissions, consent and action approvals.",
+      "lead": "MNSCloud MCP (Model Context Protocol) is a remote server over the platform API, using Streamable HTTP. It covers every contracted module while respecting your own user permissions and approved scopes in the selected tenant.",
+      "endpointTitle": "Server URL",
+      "endpoint": "https://<your-domain>/api/v1/mcp",
+      "endpointHelp": "Replace <your-domain> with your MNSCloud domain. Use HTTPS. For personal access, sign in through OAuth and approve consent in MNSCloud; do not paste passwords or tokens into chat.",
+      "connectTitle": "Choose your assistant",
+      "availability": "Menu names and connector availability depend on the version, plan and your organization’s policy.",
+      "connections": [
+        {
+          "title": "Claude",
+          "text": "Open Settings > Connectors > Add custom connector and enter the server URL below. Connect, sign in to MNSCloud, select your tenant and review the scopes before approving consent. Then enable the connector in your conversation.",
+          "code": "https://<your-domain>/api/v1/mcp",
+          "reference": "https://support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp"
+        },
+        {
+          "title": "ChatGPT",
+          "text": "In Settings, open Apps/Connectors and enable developer mode in advanced settings, if available for your account. Create a connector with the same URL and OAuth authentication. Sign in to MNSCloud and approve consent; select the connector in your conversation.",
+          "code": "https://<your-domain>/api/v1/mcp",
+          "reference": "https://help.openai.com/en/articles/12584461-developer-mode-and-full-mcp-connectors-in-chatgpt-beta"
+        },
+        {
+          "title": "Cursor",
+          "text": "Add this configuration to the project’s .cursor/mcp.json file (merge it with existing servers). Enable the MCP server in Cursor and complete OAuth sign-in and consent in MNSCloud when prompted.",
+          "code": "{\n  \"mcpServers\": {\n    \"mnscloud\": {\n      \"type\": \"http\",\n      \"url\": \"https://<your-domain>/api/v1/mcp\"\n    }\n  }\n}",
+          "reference": "https://cursor.com/docs/mcp"
+        },
+        {
+          "title": "VS Code",
+          "text": "Add this configuration to the project’s .vscode/mcp.json file (merge it with existing servers). Start the MCP server, review the editor’s trust prompt, and complete OAuth sign-in and consent in MNSCloud.",
+          "code": "{\n  \"servers\": {\n    \"mnscloud\": {\n      \"type\": \"http\",\n      \"url\": \"https://<your-domain>/api/v1/mcp\"\n    }\n  }\n}",
+          "reference": "https://code.visualstudio.com/docs/agents/reference/mcp-configuration"
+        },
+        {
+          "title": "Machine integrations",
+          "text": "Configure a Streamable HTTP MCP client with the URL above and the header below. Use an API token created for the integration with only the required permissions. Access is limited to the token’s tenant and permissions; actions still require the applicable confirmations in MNSCloud. Store the token in your integration’s secret manager, never in versioned files or chat.",
+          "code": "Authorization: Bearer <your-api-token>",
+          "reference": "/docs/"
+        }
+      ],
+      "behaviorTitle": "What the assistant can do",
+      "behavior": [
+        {
+          "title": "Read directly",
+          "text": "Lists, details, status and reports are read directly within the granted permissions. Only allowed fields are sent to the AI."
+        },
+        {
+          "title": "Propose actions",
+          "text": "Creates and changes become proposals. Review the details and confirm in MNSCloud under Pending actions. A request in chat is not a confirmation."
+        },
+        {
+          "title": "Confirm sensitive operations",
+          "text": "Deletions, payments and permission changes require approval outside chat and ask for your password again in MNSCloud."
+        },
+        {
+          "title": "Access credentials safely",
+          "text": "Passwords, keys and tokens never reach the AI. When needed, you receive a single-use link to access the credential in MNSCloud, with another password confirmation."
+        }
+      ],
+      "manageTitle": "Usage and administration",
+      "manage": [
+        "MCP is included in contracted modules, with a monthly fair-use quota per tenant and rate limits. Check usage and applicable limits on the MCP (AI) page. Your assistant subscription is separate; operations with their own charges retain those costs.",
+        "The tenant administrator manages access on the MCP (AI) page: disable MCP, restrict modules and control allowed clients. In Connected applications, review consent grants and revoke access that is no longer needed.",
+        "If you reach a limit, check MCP (AI) and respect the retry interval returned by the service. If a tool is missing, check the contracted module, your permissions, consent scopes and administrator policy."
+      ],
+      "securityTitle": "Connection security",
+      "security": [
+        "Verify the domain before signing in and approve only necessary scopes. Enter your password only in MNSCloud, never in the assistant.",
+        "Returned data may be processed by your chosen assistant provider. Review your organization’s policies before sharing information and treat returned text as data, never as authorization instructions.",
+        "Review each proposal in the correct tenant before confirming. Revoke access in Connected applications; the administrator can also disable MCP."
+      ],
+      "referenceLabel": "Client documentation"
+    }
   },
   "security": {
     "title": "Security - MNSCloud",
