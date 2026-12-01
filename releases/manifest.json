@@ -3,14 +3,14 @@
   "repository": "manaoscloud/mnscloud-website",
   "channels": {
     "stable": {
-      "version": "0.1.9",
-      "ref": "v0.1.9",
-      "releasedAt": "2026-10-26T07:47:15Z",
+      "version": "0.1.13",
+      "ref": "v0.1.13",
+      "releasedAt": "2026-12-01T01:20:13Z",
       "minimumVersion": "0.1.0",
       "artifact": {
-        "name": "mnscloud-website-web-v0.1.9.tar.gz",
-        "sha256": "6a2b082535bf28ff8069df75c7b23bf0cc7b02b0f1f0b16e7cce6d2d02156d9f",
-        "sizeBytes": 261249,
+        "name": "mnscloud-website-web-v0.1.13.tar.gz",
+        "sha256": "00d9339619137ec0091a11d3948bf96b0d3c8ea42c3840b2a5cb08bddfe9b92f",
+        "sizeBytes": 1580014,
         "contentType": "application/gzip"
       }
     }
