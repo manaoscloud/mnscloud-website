@@ -237,6 +237,12 @@ collections:
                 fields:
                   - { label: "Label", name: "label", widget: "string" }
                   - { label: "URL", name: "href", widget: "string" }
+              - label: "MCP guide action"
+                name: "mcpAction"
+                widget: "object"
+                fields:
+                  - { label: "Label", name: "label", widget: "string" }
+                  - { label: "URL", name: "href", widget: "string" }
               - { label: "Surfaces title", name: "surfacesTitle", widget: "string" }
               - label: "Surfaces"
                 name: "surfaces"
@@ -275,6 +281,44 @@ collections:
               - { label: "Boundary title", name: "boundaryTitle", widget: "string" }
               - { label: "Boundary text", name: "boundaryText", widget: "text" }
               - { label: "CTA title", name: "ctaTitle", widget: "string" }
+              - label: "MCP connection guide"
+                name: "mcp"
+                widget: "object"
+                fields:
+                  - { label: "title", name: "title", widget: "text" }
+                  - { label: "description", name: "description", widget: "text" }
+                  - { label: "lead", name: "lead", widget: "text" }
+                  - { label: "endpointTitle", name: "endpointTitle", widget: "text" }
+                  - { label: "endpoint", name: "endpoint", widget: "text" }
+                  - { label: "endpointHelp", name: "endpointHelp", widget: "text" }
+                  - { label: "connectTitle", name: "connectTitle", widget: "text" }
+                  - { label: "availability", name: "availability", widget: "text" }
+                  - { label: "behaviorTitle", name: "behaviorTitle", widget: "text" }
+                  - { label: "manageTitle", name: "manageTitle", widget: "text" }
+                  - { label: "securityTitle", name: "securityTitle", widget: "text" }
+                  - { label: "referenceLabel", name: "referenceLabel", widget: "text" }
+                  - label: "connections"
+                    name: "connections"
+                    widget: "list"
+                    fields:
+                      - { label: "title", name: "title", widget: "text" }
+                      - { label: "text", name: "text", widget: "text" }
+                      - { label: "code", name: "code", widget: "text" }
+                      - { label: "reference", name: "reference", widget: "text" }
+                  - label: "behavior"
+                    name: "behavior"
+                    widget: "list"
+                    fields:
+                      - { label: "title", name: "title", widget: "text" }
+                      - { label: "text", name: "text", widget: "text" }
+                  - label: "manage"
+                    name: "manage"
+                    widget: "list"
+                    field: { label: "Paragraph", name: "paragraph", widget: "text" }
+                  - label: "security"
+                    name: "security"
+                    widget: "list"
+                    field: { label: "Paragraph", name: "paragraph", widget: "text" }
           - label: "Page not found (404)"
             name: "notFound"
             widget: "object"

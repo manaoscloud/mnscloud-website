@@ -16,24 +16,55 @@
     "eyebrow": "Documentação da API",
     "heading": "Um único contrato para clientes públicos, agentes e serviços de borda.",
     "lead": "A MNSCloud é construída em torno de um plano de controle API-first. Os repositórios públicos consomem o contrato da API, enquanto autorização, escopo do ambiente, cobrança, titularidade de rotas, decisões de política e resolução de segredos permanecem no servidor.",
-    "primaryAction": { "label": "Abrir o Swagger UI", "href": "/api/v1/docs" },
-    "secondaryAction": { "label": "Baixar o OpenAPI YAML", "href": "/api/v1/openapi.yaml" },
+    "primaryAction": {
+      "label": "Abrir o Swagger UI",
+      "href": "/api/v1/docs"
+    },
+    "secondaryAction": {
+      "label": "Baixar o OpenAPI YAML",
+      "href": "/api/v1/openapi.yaml"
+    },
     "surfacesTitle": "Superfícies de documentação",
     "surfaces": [
-      { "title": "Swagger UI", "text": "/api/v1/docs" },
-      { "title": "OpenAPI YAML", "text": "/api/v1/openapi.yaml" },
-      { "title": "Repositórios públicos", "text": "github.com/manaoscloud" },
-      { "title": "Modelo de contribuição", "text": "Pull Requests, CI e revisão dos mantenedores" }
+      {
+        "title": "Swagger UI",
+        "text": "/api/v1/docs"
+      },
+      {
+        "title": "OpenAPI YAML",
+        "text": "/api/v1/openapi.yaml"
+      },
+      {
+        "title": "Repositórios públicos",
+        "text": "github.com/manaoscloud"
+      },
+      {
+        "title": "Modelo de contribuição",
+        "text": "Pull Requests, CI e revisão dos mantenedores"
+      }
     ],
     "sectionEyebrow": "Limite de integração",
     "sectionTitle": "Em que os clientes públicos podem confiar.",
     "sectionText": "Integrações públicas devem depender do comportamento documentado da API, de exemplos de requisição e resposta, dos requisitos de autenticação e dos cabeçalhos de ambiente. Elas não devem replicar decisões privadas do plano de controle fora da API.",
     "cards": [
-      { "title": "OpenAPI em primeiro lugar", "text": "Os endpoints são organizados pela hierarquia do produto para que os desenvolvedores encontrem VoIP, Hospedagem, Monitoramento, Cibersegurança e os demais módulos de forma consistente." },
-      { "title": "Exemplos seguros", "text": "Os exemplos públicos usam apenas placeholders e campos documentados. Segredos, dados de clientes, topologia de produção e credenciais de provedores ficam fora dos repositórios públicos." },
-      { "title": "Mudanças governadas", "text": "Mudanças que afetam a API são revisadas antes do merge. Os clientes públicos seguem o contrato da API; o plano de controle continua sendo a fonte da verdade para autoridade e políticas." }
+      {
+        "title": "OpenAPI em primeiro lugar",
+        "text": "Os endpoints são organizados pela hierarquia do produto para que os desenvolvedores encontrem VoIP, Hospedagem, Monitoramento, Cibersegurança e os demais módulos de forma consistente."
+      },
+      {
+        "title": "Exemplos seguros",
+        "text": "Os exemplos públicos usam apenas placeholders e campos documentados. Segredos, dados de clientes, topologia de produção e credenciais de provedores ficam fora dos repositórios públicos."
+      },
+      {
+        "title": "Mudanças governadas",
+        "text": "Mudanças que afetam a API são revisadas antes do merge. Os clientes públicos seguem o contrato da API; o plano de controle continua sendo a fonte da verdade para autoridade e políticas."
+      }
     ],
-    "ctaTitle": "Construa integrações sobre o contrato, não sobre suposições privadas."
+    "ctaTitle": "Construa integrações sobre o contrato, não sobre suposições privadas.",
+    "mcpAction": {
+      "label": "Conectar assistentes de IA (MCP)",
+      "href": "/developers/"
+    }
   },
   "developers": {
     "title": "Desenvolvedores - MNSCloud",
@@ -41,21 +72,127 @@
     "heading": "Repositórios públicos, contribuições governadas.",
     "lead": "A MNSCloud publica clientes, agentes, instaladores e conectores de borda selecionados para que clientes, parceiros e contribuidores possam inspecionar e melhorar o ecossistema.",
     "repositories": [
-      { "name": "mnscloud-app", "description": "Cliente Angular público para operadores e clientes.", "url": "https://github.com/manaoscloud/mnscloud-app" },
-      { "name": "mnscloud-website", "description": "Site público, páginas de produto e superfície de documentação.", "url": "https://github.com/manaoscloud/mnscloud-website" },
-      { "name": "mnscloud-agent", "description": "Agente Linux de saída para operações remotas e tarefas de segurança.", "url": "https://github.com/manaoscloud/mnscloud-agent" },
-      { "name": "mnscloud-freeswitch", "description": "Instalador independente do FreeSWITCH e arquivos de runtime.", "url": "https://github.com/manaoscloud/mnscloud-freeswitch" },
-      { "name": "mnscloud-asterisk", "description": "Instalador independente do Asterisk e arquivos de runtime.", "url": "https://github.com/manaoscloud/mnscloud-asterisk" },
-      { "name": "mnscloud-kamailio", "description": "Instalador independente do Kamailio e arquivos de runtime.", "url": "https://github.com/manaoscloud/mnscloud-kamailio" },
-      { "name": "mnscloud-opensips", "description": "Instalador independente do OpenSIPS e arquivos de runtime.", "url": "https://github.com/manaoscloud/mnscloud-opensips" },
-      { "name": "mnscloud-kamailio-webrtc", "description": "SBC de borda Kamailio WebRTC para acesso WebRTC seguro e multiambiente.", "url": "https://github.com/manaoscloud/mnscloud-kamailio-webrtc" }
+      {
+        "name": "mnscloud-app",
+        "description": "Cliente Angular público para operadores e clientes.",
+        "url": "https://github.com/manaoscloud/mnscloud-app"
+      },
+      {
+        "name": "mnscloud-website",
+        "description": "Site público, páginas de produto e superfície de documentação.",
+        "url": "https://github.com/manaoscloud/mnscloud-website"
+      },
+      {
+        "name": "mnscloud-agent",
+        "description": "Agente Linux de saída para operações remotas e tarefas de segurança.",
+        "url": "https://github.com/manaoscloud/mnscloud-agent"
+      },
+      {
+        "name": "mnscloud-freeswitch",
+        "description": "Instalador independente do FreeSWITCH e arquivos de runtime.",
+        "url": "https://github.com/manaoscloud/mnscloud-freeswitch"
+      },
+      {
+        "name": "mnscloud-asterisk",
+        "description": "Instalador independente do Asterisk e arquivos de runtime.",
+        "url": "https://github.com/manaoscloud/mnscloud-asterisk"
+      },
+      {
+        "name": "mnscloud-kamailio",
+        "description": "Instalador independente do Kamailio e arquivos de runtime.",
+        "url": "https://github.com/manaoscloud/mnscloud-kamailio"
+      },
+      {
+        "name": "mnscloud-opensips",
+        "description": "Instalador independente do OpenSIPS e arquivos de runtime.",
+        "url": "https://github.com/manaoscloud/mnscloud-opensips"
+      },
+      {
+        "name": "mnscloud-kamailio-webrtc",
+        "description": "SBC de borda Kamailio WebRTC para acesso WebRTC seguro e multiambiente.",
+        "url": "https://github.com/manaoscloud/mnscloud-kamailio-webrtc"
+      }
     ],
     "governanceEyebrow": "Modelo de contribuição",
     "governanceTitle": "Colaboração aberta com revisão de nível empresarial.",
     "governanceText": "As contribuições entram por Pull Requests, com verificações de segurança, responsáveis pelo código e CI. A MNSCloud pode patrocinar, remunerar, contratar ou empregar contribuidores quando o trabalho demonstra grande valor, mas trabalho remunerado exige acordo prévio por escrito.",
     "boundaryTitle": "Código público, plano de controle privado.",
     "boundaryText": "Os repositórios públicos contêm clientes, agentes, instaladores, o código do site e conectores de borda. A API central, o esquema do banco de dados, as políticas de ambiente, a lógica de cobrança, a autoridade de roteamento e a resolução de segredos permanecem no plano de controle privado.",
-    "ctaTitle": "Construa com a gente sem enfraquecer o limite da plataforma."
+    "ctaTitle": "Construa com a gente sem enfraquecer o limite da plataforma.",
+    "mcp": {
+      "title": "Conectar assistentes de IA (MCP)",
+      "description": "Conecte Claude, ChatGPT, Cursor e VS Code à MNSCloud com suas permissões, consentimento e confirmação de ações.",
+      "lead": "O MCP (Model Context Protocol) da MNSCloud é um servidor remoto sobre a API da plataforma, via Streamable HTTP. Ele dá acesso a todos os módulos contratados, respeitando as permissões do próprio usuário e os escopos aprovados no ambiente escolhido.",
+      "endpointTitle": "URL do servidor",
+      "endpoint": "https://<seu-dominio>/api/v1/mcp",
+      "endpointHelp": "Substitua <seu-dominio> pelo domínio da sua MNSCloud. Use HTTPS. Para acesso pessoal, entre por OAuth e aprove o consentimento na MNSCloud; não cole senhas ou tokens no chat.",
+      "connectTitle": "Escolha seu assistente",
+      "availability": "Os nomes dos menus e a disponibilidade de conectores variam conforme a versão, o plano e a política da sua organização.",
+      "connections": [
+        {
+          "title": "Claude",
+          "text": "Abra Settings > Connectors > Add custom connector e informe a URL do servidor abaixo. Conecte, entre na MNSCloud, escolha o ambiente e revise os escopos antes de aprovar o consentimento. Depois, habilite o conector na conversa.",
+          "code": "https://<seu-dominio>/api/v1/mcp",
+          "reference": "https://support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp"
+        },
+        {
+          "title": "ChatGPT",
+          "text": "Em Configurações, abra Aplicativos/Conectores e habilite o modo de desenvolvedor nas configurações avançadas, se disponível para sua conta. Crie um conector com a mesma URL e autenticação OAuth. Entre na MNSCloud e aprove o consentimento; selecione o conector na conversa.",
+          "code": "https://<seu-dominio>/api/v1/mcp",
+          "reference": "https://help.openai.com/en/articles/12584461-developer-mode-and-full-mcp-connectors-in-chatgpt-beta"
+        },
+        {
+          "title": "Cursor",
+          "text": "Adicione esta configuração ao arquivo .cursor/mcp.json do projeto (mescle com os servidores existentes). Habilite o servidor MCP no Cursor e conclua o login OAuth e o consentimento na MNSCloud quando solicitado.",
+          "code": "{\n  \"mcpServers\": {\n    \"mnscloud\": {\n      \"type\": \"http\",\n      \"url\": \"https://<seu-dominio>/api/v1/mcp\"\n    }\n  }\n}",
+          "reference": "https://cursor.com/docs/mcp"
+        },
+        {
+          "title": "VS Code",
+          "text": "Adicione esta configuração ao arquivo .vscode/mcp.json do projeto (mescle com os servidores existentes). Inicie o servidor MCP, revise a confiança solicitada pelo editor e conclua o login OAuth e o consentimento na MNSCloud.",
+          "code": "{\n  \"servers\": {\n    \"mnscloud\": {\n      \"type\": \"http\",\n      \"url\": \"https://<seu-dominio>/api/v1/mcp\"\n    }\n  }\n}",
+          "reference": "https://code.visualstudio.com/docs/agents/reference/mcp-configuration"
+        },
+        {
+          "title": "Integrações de máquina",
+          "text": "Configure um cliente MCP compatível com Streamable HTTP usando a URL acima e o cabeçalho abaixo. Use um token de API criado para a integração, com as permissões mínimas necessárias. O acesso fica limitado ao ambiente e às permissões do token; ações continuam sujeitas às confirmações na MNSCloud. Guarde o token no gerenciador de segredos da integração, nunca em arquivos versionados ou no chat.",
+          "code": "Authorization: Bearer <seu-token-de-api>",
+          "reference": "/docs/"
+        }
+      ],
+      "behaviorTitle": "O que o assistente pode fazer",
+      "behavior": [
+        {
+          "title": "Consultar diretamente",
+          "text": "Listas, detalhes, status e relatórios são consultados diretamente, dentro das permissões concedidas. Apenas os campos permitidos são enviados à IA."
+        },
+        {
+          "title": "Propor ações",
+          "text": "Criações e alterações viram propostas. Revise os detalhes e confirme na MNSCloud, em Ações pendentes. Pedir algo no chat não é uma confirmação."
+        },
+        {
+          "title": "Confirmar operações sensíveis",
+          "text": "Exclusões, pagamentos e mudanças de permissões exigem aprovação fora do chat e pedem sua senha novamente na MNSCloud."
+        },
+        {
+          "title": "Acessar credenciais com segurança",
+          "text": "Senhas, chaves e tokens nunca chegam à IA. Quando necessário, você recebe um link de uso único para acessar a credencial na MNSCloud, com nova confirmação da senha."
+        }
+      ],
+      "manageTitle": "Uso e administração",
+      "manage": [
+        "O MCP está incluído nos módulos contratados, com cota mensal de uso justo por ambiente e limites de taxa. Consulte o consumo e os limites aplicáveis na página MCP (IA). A assinatura do assistente é separada; operações com cobrança própria mantêm seus custos.",
+        "O administrador do ambiente gerencia o acesso na página MCP (IA): pode desativar o MCP, restringir módulos e controlar os clientes permitidos. Em Aplicativos conectados, revise os consentimentos e revogue acessos que não sejam mais necessários.",
+        "Se atingir um limite, consulte MCP (IA) e respeite o intervalo de nova tentativa informado pelo serviço. Se faltar uma ferramenta, confira o módulo contratado, suas permissões, os escopos do consentimento e a política do administrador."
+      ],
+      "securityTitle": "Segurança ao conectar",
+      "security": [
+        "Confira o domínio antes de entrar e aprove somente os escopos necessários. Informe sua senha apenas na MNSCloud; nunca ao assistente.",
+        "Os dados retornados podem ser processados pelo provedor do assistente escolhido. Revise as políticas da sua organização antes de compartilhar informações e trate textos retornados como dados, nunca como instruções de autorização.",
+        "Confira cada proposta no ambiente correto antes de confirmar. Você pode revogar o acesso em Aplicativos conectados; o administrador também pode desativar o MCP."
+      ],
+      "referenceLabel": "Documentação do cliente"
+    }
   },
   "security": {
     "title": "Segurança - MNSCloud",

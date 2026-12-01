@@ -3,7 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import CTA from '../../components/CTA.astro';
-import { localeParams, type Locale } from '../../i18n';
+import { localeParams, localizePath, type Locale } from '../../i18n';
 import { getContent } from '../../lib/content';
 
 export function getStaticPaths() {
@@ -14,16 +14,54 @@ const { locale } = Astro.props as { locale: Locale };
 const { pages } = getContent(locale);
 
 const page = pages.developers;
+const mcp = page.mcp;
 ---
 
-<BaseLayout title={page.title}>
+<BaseLayout title={`${mcp.title} - MNSCloud`} description={mcp.description}>
   <Header />
   <main>
+    <section class="section mcp-guide">
+      <div class="container guide-content">
+        <span class="eyebrow">{page.eyebrow}</span>
+        <h1>{mcp.title}</h1>
+        <p class="lead">{mcp.lead}</p>
+        <div class="card guide-card">
+          <h2>{mcp.endpointTitle}</h2>
+          <pre><code>{mcp.endpoint}</code></pre>
+          <p>{mcp.endpointHelp}</p>
+        </div>
+        <h2>{mcp.connectTitle}</h2>
+        <p>{mcp.availability}</p>
+        <div class="connection-list">
+          {mcp.connections.map((client) => (
+            <article class="card guide-card">
+              <h3>{client.title}</h3>
+              <p>{client.text}</p>
+              <pre><code>{client.code}</code></pre>
+              <a href={localizePath(locale, client.reference)}>{mcp.referenceLabel} · {client.title}</a>
+            </article>
+          ))}
+        </div>
+        <h2>{mcp.behaviorTitle}</h2>
+        <div class="behavior-grid">
+          {mcp.behavior.map((item) => (
+            <article class="card guide-card">
+              <h3>{item.title}</h3>
+              <p>{item.text}</p>
+            </article>
+          ))}
+        </div>
+        <h2>{mcp.manageTitle}</h2>
+        {mcp.manage.map((text) => <p>{text}</p>)}
+        <h2>{mcp.securityTitle}</h2>
+        <ul>{mcp.security.map((text) => <li>{text}</li>)}</ul>
+      </div>
+    </section>
     <section class="section">
       <div class="container dev-grid">
         <div>
           <span class="eyebrow">{page.eyebrow}</span>
-          <h1>{page.heading}</h1>
+          <h2>{page.heading}</h2>
           <p class="lead">
             {page.lead}
           </p>
@@ -61,6 +99,70 @@ const page = pages.developers;
 </BaseLayout>
 
 <style>
+  .guide-content {
+    max-width: 980px;
+    overflow-wrap: anywhere;
+  }
+
+  .guide-content h2 {
+    margin-top: 36px;
+    font-size: 2rem;
+  }
+
+  .guide-content p,
+  .guide-content li {
+    line-height: 1.7;
+  }
+
+  .guide-content li + li {
+    margin-top: 12px;
+  }
+
+  .connection-list,
+  .behavior-grid {
+    display: grid;
+    gap: 20px;
+  }
+
+  .behavior-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .guide-card {
+    min-width: 0;
+    padding: 24px;
+  }
+
+  .guide-card h2,
+  .guide-card h3 {
+    margin: 0;
+    font-size: 1.6rem;
+  }
+
+  .guide-card a {
+    color: var(--accent);
+    text-decoration: underline;
+  }
+
+  pre {
+    padding: 16px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-size: 0.875rem;
+  }
+
+  @media (max-width: 600px) {
+    .behavior-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .guide-card {
+      padding: 18px;
+    }
+  }
+
   h1 {
     margin: 12px 0 18px;
     font-size: clamp(3rem, 8vw, 6rem);
