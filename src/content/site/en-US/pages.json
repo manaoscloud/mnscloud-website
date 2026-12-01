@@ -182,7 +182,8 @@
       "manageTitle": "Usage and administration",
       "manage": [
         "MCP is included in contracted modules, with a monthly fair-use quota per tenant and rate limits. Check usage and applicable limits on the MCP (AI) page. Your assistant subscription is separate; operations with their own charges retain those costs.",
-        "The tenant administrator manages access on the MCP (AI) page: disable MCP, restrict modules and control allowed clients. In Connected applications, review consent grants and revoke access that is no longer needed.",
+        "The tenant administrator manages access on the MCP (AI) page: disable MCP and restrict modules. In Connected applications, review consent grants and revoke access that is no longer needed.",
+        "End customers can connect from the customer portal (/oauth/consent) with read-only access when the tenant enables this option (portalEnabled), and revoke access in Connected applications.",
         "If you reach a limit, check MCP (AI) and respect the retry interval returned by the service. If a tool is missing, check the contracted module, your permissions, consent scopes and administrator policy."
       ],
       "securityTitle": "Connection security",
