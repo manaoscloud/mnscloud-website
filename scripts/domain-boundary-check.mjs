@@ -6,6 +6,7 @@ const officialDomainPatterns = [/manaos\.cloud/i, /manaoscloud\.com/i];
 const allowedOfficialDomainFiles = new Set([
   'astro.config.mjs',
   'README.md',
+  'server.json',
   'src/content/site/settings.json',
 ]);
 
