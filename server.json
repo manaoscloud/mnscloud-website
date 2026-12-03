@@ -3,8 +3,19 @@
   "name": "io.github.manaoscloud/mnscloud",
   "title": "MNSCloud",
   "description": "Remote MCP server for MNSCloud: manage cloud, PBX, domains, DNS, and billing via OAuth 2.1.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://manaos.cloud/developers",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/manaoscloud/mnscloud-website/main/public/brand/favicon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/manaoscloud/mnscloud-website",
+    "source": "github"
+  },
   "remotes": [
     {
       "type": "streamable-http",
