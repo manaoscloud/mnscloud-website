@@ -69,6 +69,33 @@
     ],
     "ctaTitle": "Mantenga la operación del cliente cerca de la infraestructura que lo atiende."
   },
+  "conversations": {
+    "title": "Conversaciones - Atención omnicanal - MNSCloud",
+    "description": "Módulo Conversaciones de MNSCloud: una bandeja de entrada omnicanal para atender WhatsApp, Instagram, Messenger, Telegram, correo electrónico y chat del sitio con su marca.",
+    "eyebrow": "Conversaciones",
+    "heading": "Una bandeja de entrada omnicanal para todo el equipo",
+    "lead": "Empresas, ISPs y revendedores atienden WhatsApp, Instagram, Messenger, Telegram, correo electrónico y el chat del sitio en una sola bandeja, con su marca, y pueden revender el módulo a sus clientes, con una cuenta por cliente.",
+    "cardTitle": "Lo que ofrece el módulo",
+    "items": [
+      "Bandeja de entrada omnicanal con asignación, transferencia y notas internas.",
+      "Canales WhatsApp (Cloud API), Instagram, Facebook Messenger, Telegram, correo electrónico y widget de chat del sitio, configurado por conexión y restringido al sitio autorizado.",
+      "Cockpit y kanban de conversaciones por etapa.",
+      "Respuestas rápidas.",
+      "Aplicación del agente para web y móvil, instalable como PWA, con notificaciones push, presencia y modo offline.",
+      "Medios con análisis antivirus.",
+      "Flujos de automatización con bots.",
+      "Informe mensual de uso, con mensajes y conversaciones.",
+      "Cuentas por cliente para reventa, con portal del cliente.",
+      "Facturación por puesto de agente y por canal externo, con las cantidades incluidas en el paquete."
+    ],
+    "sectionsTitle": "Para quién es",
+    "sections": [
+      { "title": "ISPs", "items": ["Atención y ventas en todos los canales.", "La identificación del cliente mediante el ERP del proveedor está en homologación con socios."] },
+      { "title": "Empresas con equipo de atención", "items": ["Una operación compartida para organizar la asignación y el seguimiento de las conversaciones.", "Presencia, historial y respuestas rápidas para el equipo."] },
+      { "title": "Revendedores y agencias", "items": ["Atienda a sus propios clientes con una cuenta separada para cada uno.", "Revenda el módulo con portal del cliente y su marca."] }
+    ],
+    "ctaTitle": "Centralice las conversaciones de su operación y ofrezca atención omnicanal a sus clientes."
+  },
   "ged": {
     "title": "GED - Gestión Electrónica de Documentos - MNSCloud",
     "description": "Módulo GED de MNSCloud: documentos organizados por cliente, archivo con búsqueda, versiones con SHA-256, antivirus, retención, portal del cliente y firma electrónica.",

@@ -513,6 +513,31 @@ collections:
           - { label: "Monitoring", name: "monitoring", widget: "object", fields: *module_page_fields }
           - { label: "Cyber Security", name: "cyberSecurity", widget: "object", fields: *module_page_fields }
           - { label: "Support", name: "support", widget: "object", fields: *module_page_fields }
+          - label: "Conversations"
+            name: "conversations"
+            widget: "object"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description (SEO)", name: "description", widget: "text" }
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Heading", name: "heading", widget: "string" }
+              - { label: "Lead", name: "lead", widget: "text" }
+              - { label: "Card title", name: "cardTitle", widget: "string" }
+              - label: "Items"
+                name: "items"
+                widget: "list"
+                field: { label: "Item", name: "item", widget: "string" }
+              - { label: "Sections title", name: "sectionsTitle", widget: "string" }
+              - label: "Sections"
+                name: "sections"
+                widget: "list"
+                fields:
+                  - { label: "Title", name: "title", widget: "string" }
+                  - label: "Items"
+                    name: "items"
+                    widget: "list"
+                    field: { label: "Item", name: "item", widget: "string" }
+              - { label: "CTA title", name: "ctaTitle", widget: "string" }
           - label: "GED"
             name: "ged"
             widget: "object"
