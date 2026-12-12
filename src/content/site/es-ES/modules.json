@@ -61,6 +61,18 @@
       ]
     },
     {
+      "slug": "conversations",
+      "eyebrow": "Atención omnicanal",
+      "title": "Conversaciones",
+      "summary": "Una bandeja de entrada omnicanal para atender a sus clientes en todos los canales, con su marca y opción de reventa.",
+      "href": "/modules/conversations",
+      "features": [
+        { "title": "Todos los canales", "description": "WhatsApp, Instagram, Messenger, Telegram, correo electrónico y chat del sitio en una sola bandeja." },
+        { "title": "Operación en equipo", "description": "Asignación, transferencias, notas internas, cockpit y kanban por etapa." },
+        { "title": "Reventa", "description": "Una cuenta por cliente, portal del cliente y operación con su marca." }
+      ]
+    },
+    {
       "slug": "ged",
       "eyebrow": "Documentos",
       "title": "GED - Gestión Electrónica de Documentos",

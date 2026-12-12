@@ -69,6 +69,33 @@
     ],
     "ctaTitle": "Keep customer operations close to the infrastructure that serves them."
   },
+  "conversations": {
+    "title": "Conversations - Omnichannel Service - MNSCloud",
+    "description": "MNSCloud Conversations: one omnichannel inbox for teams to serve WhatsApp, Instagram, Messenger, Telegram, email, and website chat under their own brand.",
+    "eyebrow": "Conversations",
+    "heading": "One omnichannel inbox for the whole team",
+    "lead": "Companies, ISPs, and resellers serve WhatsApp, Instagram, Messenger, Telegram, email, and website chat from one inbox, under their own brand, and can resell the module to their customers with one account per customer.",
+    "cardTitle": "What the module delivers",
+    "items": [
+      "Omnichannel inbox with assignment, transfer, and internal notes.",
+      "WhatsApp (Cloud API), Instagram, Facebook Messenger, Telegram, email, and website chat widget, configured per connection and restricted to the authorized website.",
+      "Cockpit and kanban of conversations by stage.",
+      "Quick replies.",
+      "Attendant app for web and mobile, installable as a PWA, with push notifications, presence, and offline mode.",
+      "Media with antivirus scanning.",
+      "Automation flows with bots.",
+      "Monthly usage report for messages and conversations.",
+      "Accounts per customer for resale, with a customer portal.",
+      "Billing per attendant seat and per external channel, with quantities included in the package."
+    ],
+    "sectionsTitle": "Who it is for",
+    "sections": [
+      { "title": "ISPs", "items": ["Support and sales on every channel.", "Customer identification through the provider's ERP is being certified with partners (in homologation)."] },
+      { "title": "Companies with a service team", "items": ["One shared operation to organize assignment and conversation follow-up.", "Presence, history, and quick replies for the team."] },
+      { "title": "Resellers and agencies", "items": ["Serve your own customers with a separate account for each one.", "Resell the module with a customer portal and your brand."] }
+    ],
+    "ctaTitle": "Bring your operation's conversations together and offer omnichannel service to your customers."
+  },
   "ged": {
     "title": "GED - Electronic Document Management - MNSCloud",
     "description": "MNSCloud GED module: documents organized per customer, searchable archive, SHA-256 versions, antivirus, retention, customer portal and electronic signature.",

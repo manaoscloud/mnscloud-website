@@ -61,6 +61,18 @@
       ]
     },
     {
+      "slug": "conversations",
+      "eyebrow": "Atendimento omnichannel",
+      "title": "Conversas",
+      "summary": "Uma caixa de entrada omnichannel para sua equipe atender clientes em todos os canais, com a sua marca e opção de revenda.",
+      "href": "/modules/conversations",
+      "features": [
+        { "title": "Todos os canais", "description": "WhatsApp, Instagram, Messenger, Telegram, e-mail e chat do site em uma só caixa de entrada." },
+        { "title": "Operação em equipe", "description": "Distribuição, transferência, notas internas, cockpit e kanban por etapa." },
+        { "title": "Revenda", "description": "Uma conta por cliente, portal do cliente e operação com a sua marca." }
+      ]
+    },
+    {
       "slug": "ged",
       "eyebrow": "Documentos",
       "title": "GED - Gestão Eletrônica de Documentos",
