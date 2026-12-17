@@ -111,9 +111,10 @@
       "Retención por tipo de documento, bloqueo legal (legal hold) y eliminación con doble aprobación.",
       "Al aprobar, registra los metadatos de digitalización del Anexo II del Decreto 10.278/2020 brasileño y apoya su rutina de digitalización.",
       "Portal del cliente con filtros, visor, carga de archivos para revisión y solicitudes de documentos.",
+      "El cliente también puede gestionar sus propias carpetas, cargas, miembros del equipo, aprobaciones y firmas desde el portal, que muestra la marca del revendedor.",
       "Sugerencias de metadatos por IA, con límite mensual de IA por cuenta.",
-      "Firma electrónica: nativa de MNSCloud (firma simple, Ley 14.063/2020 de Brasil) o en su propia cuenta Clicksign/D4Sign, con código de verificación pública.",
-      "Región de almacenamiento en Brasil disponible como opción, para mantener los datos en el país."
+      "Firma electrónica: nativa de MNSCloud (firma simple, Ley 14.063/2020 de Brasil) o en su propia cuenta Clicksign, con código de verificación pública.",
+      "Los documentos se almacenan en Brasil (región de São Paulo) para mantener los datos en el país."
     ],
     "sectionsTitle": "Para quién es",
     "sections": [

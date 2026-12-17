@@ -126,7 +126,7 @@
       "features": [
         { "title": "Accounts and folders", "description": "A space organized per customer, with folders and permissions." },
         { "title": "Content search", "description": "Text extraction, OCR and search with page previews." },
-        { "title": "Electronic signature", "description": "Native signature or your own Clicksign/D4Sign account." }
+        { "title": "Electronic signature", "description": "Native signature or your own Clicksign account." }
       ]
     },
     {
