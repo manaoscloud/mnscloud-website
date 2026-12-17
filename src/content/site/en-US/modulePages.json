@@ -111,9 +111,10 @@
       "Retention by document type, legal hold and two-person disposal.",
       "On approval, it records the digitization metadata of Annex II of Brazilian Decree 10.278/2020 and supports your digitization routine.",
       "Customer portal with filters, viewer, upload for review and document requests.",
+      "Customers can also manage their own folders, uploads, team members, approvals and signatures in the portal, which displays the reseller's brand.",
       "AI suggestions of metadata, with a monthly AI limit per account.",
-      "Electronic signature: native MNSCloud (simple signature, Brazilian Law 14.063/2020) or your own Clicksign/D4Sign account, with a public verification code.",
-      "A Brazilian storage region is available as an option, to keep data in the country."
+      "Electronic signature: native MNSCloud (simple signature, Brazilian Law 14.063/2020) or your own Clicksign account, with a public verification code.",
+      "Documents are stored in Brazil (São Paulo region) to keep data in the country."
     ],
     "sectionsTitle": "Who it is for",
     "sections": [

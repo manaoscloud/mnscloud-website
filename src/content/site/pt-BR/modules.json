@@ -81,7 +81,7 @@
       "features": [
         { "title": "Contas e pastas", "description": "Um espaço organizado por cliente, com pastas e permissões." },
         { "title": "Busca no conteúdo", "description": "Extração de texto, OCR e busca com pré-visualização das páginas." },
-        { "title": "Assinatura eletrônica", "description": "Assinatura nativa ou com a sua conta Clicksign/D4Sign." }
+        { "title": "Assinatura eletrônica", "description": "Assinatura nativa ou com a sua própria conta Clicksign." }
       ]
     },
     {

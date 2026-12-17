@@ -111,9 +111,10 @@
       "Retenção por tipo de documento, bloqueio legal (legal hold) e descarte com dupla aprovação.",
       "Na aprovação, registra os metadados de digitalização do Anexo II do Decreto 10.278/2020 e apoia a sua rotina de digitalização.",
       "Portal do cliente com filtros, visualizador, envio de arquivos para revisão e pedidos de documento.",
+      "O cliente pode gerenciar as próprias pastas, envios, equipe, aprovações e assinaturas pelo portal, que mostra a marca da revenda.",
       "Sugestões de metadados por IA, com limite mensal de IA por conta.",
-      "Assinatura eletrônica: nativa da MNSCloud (assinatura simples, Lei 14.063/2020) ou na sua própria conta Clicksign/D4Sign, com código de verificação pública.",
-      "Região de armazenamento no Brasil disponível como opção, para manter os dados no país."
+      "Assinatura eletrônica: nativa da MNSCloud (assinatura simples, Lei 14.063/2020) ou na sua própria conta Clicksign, com código de verificação pública.",
+      "Documentos armazenados no Brasil (região São Paulo), para manter os dados no país."
     ],
     "sectionsTitle": "Para quem é",
     "sections": [
